@@ -49,6 +49,7 @@ jobs:
           pip install coverage
           pip install -e ".[dev]"
           pip install matplotlib
+          pip install pyqt5
         working-directory: src/client
 
       - name: Install server dependencies (for communication tests)
