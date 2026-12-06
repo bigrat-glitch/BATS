@@ -49,7 +49,7 @@ jobs:
           pip install coverage
           pip install -e ".[dev]"
           pip install matplotlib
-          pip install pyqt5
+          pip install pyqt5 "napari[pyqt5]>=0.4.17,<0.6"
         working-directory: src/client
 
       - name: Install server dependencies (for communication tests)
